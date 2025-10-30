@@ -1,0 +1,17 @@
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form1.resources
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form2.resources
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.exe
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.deps.json
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.dll
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.dll
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\refint\WinFormsApp1.dll
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\mihai\Desktop\UNI Stuff\СТ\Homework\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\ref\WinFormsApp1.dll
